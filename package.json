@@ -1,0 +1,18 @@
+{
+  "name": "interview-teammate",
+  "version": "1.0.0",
+  "description": "AI-powered hiring & interview assistant — candidate profiling, tailored questions, debrief intelligence",
+  "type": "module",
+  "bin": {
+    "interview-teammate": "./src/cli.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "pdf-parse": "^1.1.1"
+  },
+  "keywords": ["hiring", "interview", "ai", "claude", "teams", "ado"],
+  "license": "MIT"
+}
